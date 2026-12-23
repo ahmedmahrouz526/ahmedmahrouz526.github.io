@@ -1,0 +1,8 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #161c2e; color: #dfe4f2; font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+h1, h2 { color: #f2f4fa; line-height: 1.25; }
+h2 { margin-top: 2em; font-size: 1.25rem; }
+a { color: #f5b53c; overflow-wrap: anywhere; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; }
+li { margin: .4em 0; }
